@@ -1,0 +1,5 @@
+policy_manager
+*.exe
+policies.csv
+.DS_Store
+.vscode/
